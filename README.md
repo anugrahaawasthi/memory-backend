@@ -51,6 +51,8 @@ A helper script for that lives on the user's machine (see docs/mac-upload.md).
 | `embed-server/server.mjs` | OpenAI-compatible `/v1/embeddings` on :8010 backed by node-llama-cpp |
 | `embed-server/qmd-services-guard.sh` | cron health-guard: keeps embed server (:8010) + MCP (:8181) alive |
 | `skills/claude-export-ingest-SKILL.md` | Hermes agent skill (operator procedure) |
+| [`memory-core`](https://github.com/anugrahaawasthi/memory-core) | Shared-memory MCP server (observations + search) — deployed alongside, registered in Hermes as `memory` |
+| [`qmd` fork](https://github.com/anugrahaawasthi/qmd) | The engine: collections, hybrid query, embedding (patched) |
 
 ## Environment contract
 
