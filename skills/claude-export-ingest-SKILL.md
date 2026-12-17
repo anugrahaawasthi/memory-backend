@@ -3,7 +3,7 @@ name: claude-export-manifest-ingest
 description: "Ingest Claude export ZIP drops into the QMD vault."
 version: 2.0.0
 author: Hermes Agent
-license: MIT
+license: Apache-2.0
 platforms: [linux]
 metadata:
   hermes:
