@@ -22,10 +22,10 @@ conversation parts (`-001.zip`, ...). Collect them in one folder, e.g.
 One-liner (add to shell alias if you like):
 
 ```bash
-rsync -av --partial ~/Downloads/claude-export/ user@192.0.2.20:migrations/inbox-claude/
+rsync -av --partial ~/Downloads/claude-export/ user@gateway-host:migrations/inbox-claude/
 ```
 
-(Tailscale hostname works too: `user@gateway-host:migrations/inbox-claude/`)
+(Any hostname that reaches the gateway works, for example its Tailscale name.)
 
 The cron watcher on the gateway picks them up within a minute: unpacks,
 redacts, writes vault notes, indexes (`qmd update && qmd embed`), and moves
@@ -34,7 +34,7 @@ the ZIPs to `~/migrations/processed/`.
 ## 4. (If configured) Hermes session import
 
 ```bash
-ssh user@192.0.2.20 /path/to/hermes/venv/bin/python ~/migrations/hermes_session_import.py
+ssh user@gateway-host /path/to/hermes/venv/bin/python ~/migrations/hermes_session_import.py
 ```
 
 Dry-run first if you want to see the payload counts: add `--dry-run`.

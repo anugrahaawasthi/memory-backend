@@ -1,7 +1,7 @@
 # memory-backend
 
 Self-hosted memory pipeline: Claude.ai export → redacted Obsidian vault notes
-→ QMD hybrid search → Hermes session history. Runs on the gateway LXC
+→ QMD hybrid search → Hermes session history. Runs on a gateway host,
 designed to be setup-agnostic — every external dependency
 (embedding endpoint, vault path) is an env var.
 
